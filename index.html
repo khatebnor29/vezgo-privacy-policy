@@ -1,44 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vezgo — Privacy Policy | מדיניות פרטיות | سياسة الخصوصية</title>
+<meta name="theme-color" content="#23525B">
+<title>Privacy policy | Vezgo</title>
+<meta name="description" content="What Vezgo collects, why, who it is shared with, how long it is kept and what your rights are.">
 <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="stylesheet" href="style.css">
+<noscript><style>section{display:block}.tabs,.toc{display:none}section+section{margin-top:20px}</style></noscript>
 </head>
 <body>
-
+<a class="skip" href="#main" data-t="skip">Skip to the content</a>
 <header>
-  <a class="logo" href="https://vezgo.app/"><img src="logo.svg" alt="Vezgo" width="126" height="40"></a>
-  <p>Privacy Policy · מדיניות פרטיות · سياسة الخصوصية</p>
-  <div class="nav">
-    <a href="home.html">Home</a>
-    <a href="index.html">Privacy</a>
-    <a href="terms.html">Terms</a>
+  <div class="top">
+    <a class="logo" href="https://vezgo.app/" data-label="site" aria-label="Vezgo website"><img src="logo.svg" alt="Vezgo" width="113" height="36"></a>
+    <div class="tabs" role="group" data-label="pick" aria-label="Language">
+      <button type="button" lang="he" aria-pressed="false">עברית</button>
+      <button type="button" lang="ar" aria-pressed="false">العربية</button>
+      <button type="button" lang="en" aria-pressed="true">English</button>
+    </div>
   </div>
 </header>
+<nav class="nav" aria-label="Vezgo"><ul>
+  <li><a href="terms.html" data-go="terms.html" data-t="terms">Terms of service</a></li>
+  <li><a href="index.html" data-go="index.html" data-t="privacy" aria-current="page">Privacy policy</a></li>
+  <li><a href="accessibility.html" data-go="accessibility.html" data-t="accessibility">Accessibility</a></li>
+</ul></nav>
 
-<div class="wrap">
-  <div class="tabs">
-    <button class="active" onclick="show('en',this)">English</button>
-    <button onclick="show('he',this)">עברית</button>
-    <button onclick="show('ar',this)">العربية</button>
-  </div>
-
-  <section id="en" class="active" dir="ltr" lang="en">
+<main class="wrap" id="main">
+<section lang="en" dir="ltr" class="active">
     <div class="card">
-      <h2>Privacy Policy</h2>
+      <h1>Privacy Policy</h1>
       <div class="updated">Last updated: 24 December 2026</div>
       <p>This policy explains what personal information Vezgo collects, why, who it is shared with, how long it is kept and what your rights are — under the Israeli Protection of Privacy Law, 5741-1981 (including Amendment 13) and the Data Security Regulations. If the Hebrew version and a translation differ, the Hebrew version prevails.</p>
 
-      <h3>1. Who is responsible for your data</h3>
-      <p>The database controller is Vezgo — business no. 212345136, Tamra, Israel. For any privacy question: support@vezgo.app (subject: "Privacy").</p>
+      <h2>1. Who is responsible for your data</h2>
+      <p>The database controller is Vezgo — business no. 212345136, Tamra, Israel. For any privacy question: <a href="mailto:support@vezgo.app">support@vezgo.app</a> (subject: "Privacy").</p>
 
-      <h3>2. What we collect</h3>
+      <h2>2. What we collect</h2>
       <ul>
         <li>Account details: full name, email, phone number, and an encrypted password — or sign-in with Google or Apple. With Apple you may choose to hide your email; we then receive a private relay address from Apple.</li>
         <li>Vehicle details: manufacturer, model, year, colour, engine type and licence plate. If you tap "Fill in from the plate number", the app sends only the plate number to the Ministry of Transport's public vehicle register (data.gov.il) and fills in the car's technical details from it. To keep the date of your next test right and remind you in time, our server also asks this register: when a car has no date, shortly before the date you have, when the date has passed, and after a test with us. Here too only the plate number is sent. The register holds no owner details, and nothing else about you is sent.</li>
@@ -53,10 +56,11 @@
         <li>If you work with us as a driver: your jobs and what you earned, payments to you, the photos you take on a job, and your location at the moment you record a failed visit or leave a vehicle at a garage.</li>
         <li>Technical data: app version, device model, a push-notification identifier, crash reports, and app error reports (the screen and the error, linked to your account so we can fix it).</li>
         <li>Profile photo: only if you choose to upload one.</li>
+        <li>Mail you send us: when you write to <a href="mailto:support@vezgo.app">support@vezgo.app</a> we keep your address, what you wrote and the files you attached, so that we can answer you.</li>
         <li>Acceptance of these documents: which version of the terms and this policy you accepted, and when.</li>
       </ul>
 
-      <h3>3. Why we use it</h3>
+      <h2>3. Why we use it</h2>
       <ul>
         <li>To carry out your order: collecting, servicing and returning the vehicle, and coordinating with the testing centre or garage.</li>
         <li>To check that the address is inside the service area, and to prevent orders with false details.</li>
@@ -67,79 +71,85 @@
         <li>For news and offers — only if you agreed, and always with a way to stop.</li>
       </ul>
 
-      <h3>4. Do you have to give us this data?</h3>
+      <h2>4. Do you have to give us this data?</h2>
       <p>There is no legal obligation to give us any data. But without a name, phone, vehicle details and a collection address we cannot provide the service. A profile photo and agreeing to offers are optional.</p>
 
-      <h3>5. Who we share data with</h3>
+      <h2>5. Who we share data with</h2>
       <p>We do not sell personal data. We pass on only what is needed, to:</p>
       <ul>
         <li>Our drivers and support team — name, phone, address and vehicle details, to carry out the order.</li>
         <li>The testing centre or garage — the vehicle details and what the service needs.</li>
-        <li>PayPlus (Israel) — payment processing.</li>
+        <li>PayPlus and the clearing company it works with (Israel) — payment processing.</li>
         <li>Morning / Green Invoice (Israel) — issuing receipts.</li>
         <li>Supabase — servers and database (hosted in the EU).</li>
-        <li>Google (Firebase, Maps, Google sign-in) — notifications, crash reports, address search, maps and sign-in.</li>
+        <li>Google (Firebase, Maps, Google sign-in, Gmail) — notifications, crash reports, address search, maps, sign-in, and the mailbox in which we read and answer mail.</li>
         <li>Apple — Sign in with Apple, only if you choose it.</li>
-        <li>Resend — operational emails (confirmations, password resets, receipts).</li>
+        <li>Resend — sending operational emails (confirmations, password resets, receipts) and receiving the mail you send to <a href="mailto:support@vezgo.app">support@vezgo.app</a>.</li>
+        <li>GitHub and Cloudflare — hosting of our website, of these pages and of our staff system.</li>
+        <li>The Ministry of Transport's public vehicle register — the plate number only, as explained in section 2.</li>
         <li>Authorities — only where the law requires it, or to protect our rights in legal proceedings.</li>
       </ul>
 
-      <h3>6. Transfers outside Israel</h3>
+      <h2>6. Transfers outside Israel</h2>
       <p>Some of our providers store data in the EU and the United States. Transfers are made under the Privacy Protection (Transfer of Data to Databases Abroad) Regulations, to providers committed to an adequate level of protection.</p>
 
-      <h3>7. How long we keep data</h3>
+      <h2>7. How long we keep data</h2>
       <ul>
         <li>Account and vehicle details — while the account is active.</li>
         <li>Orders, payments and receipts — 7 years, as tax law requires.</li>
         <li>Support chat messages and the photos in them — 180 days, then deleted automatically. Clearing the chat in the app empties your screen; our copy is deleted after the same 180 days. A message you reported is kept with the report until the complaint is handled.</li>
         <li>Vehicle photos and messages with the driver — up to 3 years after the order, to handle claims and disputes.</li>
+        <li>Mail to <a href="mailto:support@vezgo.app">support@vezgo.app</a> — as long as needed to handle the matter and any claim about it.</li>
         <li>Crash reports — under Google's policy, usually up to 90 days. App error reports — 60 days.</li>
         <li>The record of which terms you accepted — while the account is active, and afterwards as long as needed to show consent.</li>
       </ul>
       <p>After that, data is deleted or made anonymous.</p>
 
-      <h3>8. Security</h3>
-      <p>Data travels over encrypted connections (HTTPS/TLS) and is stored with row-level access controls, so each user reaches only their own data and each staff member only what their role needs. Payment confirmation happens on the server only, and the database is backed up daily. If a serious security incident happens, we will act and report it as the law requires.</p>
+      <h2>8. Security</h2>
+      <p>Data travels over encrypted connections (HTTPS/TLS) and is stored with row-level access controls, so each user reaches only their own data and each staff member only what their role needs. Payment confirmation happens on the server only, and the database is backed up daily. A manager signs in to the staff system in two steps, and what the team does there is recorded. If a serious security incident happens, we will act and report it as the law requires.</p>
 
-      <h3>9. Your rights</h3>
+      <h2>9. Your rights</h2>
       <ul>
         <li>To see the data we hold about you (section 13 of the law).</li>
         <li>To ask us to correct or delete data that is wrong, incomplete, unclear or out of date (section 14).</li>
         <li>To stop marketing messages at any time.</li>
         <li>To delete your account at any time.</li>
       </ul>
-      <p>Write to support@vezgo.app. We reply within 30 days. If you are not satisfied, you may contact the Israeli Privacy Protection Authority.</p>
+      <p>Write to <a href="mailto:support@vezgo.app">support@vezgo.app</a>. We reply within 30 days. If you are not satisfied, you may contact the Israeli Privacy Protection Authority.</p>
 
-      <h3>10. Deleting your account</h3>
-      <p>Delete your account in the app: Profile → Delete account. If you cannot sign in, email support@vezgo.app from the address on the account with the subject "Delete my account", and we will delete it within 30 days. Records the law requires us to keep (such as receipts) are kept only for the required period.</p>
+      <h2>10. Deleting your account</h2>
+      <p>Delete your account in the app: Profile → Delete account. If you cannot sign in, email <a href="mailto:support@vezgo.app">support@vezgo.app</a> from the address on the account with the subject "Delete my account", and we will delete it within 30 days. Records the law requires us to keep (such as receipts) are kept only for the required period.</p>
 
-      <h3>11. Messages and notifications</h3>
+      <h2>11. Messages and notifications</h2>
       <p>Service notifications about your orders are part of the service. Marketing messages and offers are sent only with your consent, under section 30A of the Communications Law, and you can always stop them — in the app's notification settings or by emailing us.</p>
 
-      <h3>12. Minors</h3>
+      <h2 id="en-cookies">12. Our website and cookies</h2>
+      <p>vezgo.app and these pages set no cookies and carry no advertising or analytics trackers. The language you choose is kept in your own browser only. The company that hosts the pages sees the technical details every website sees, such as the IP address. The app holds no advertising trackers either.</p>
+
+      <h2>13. Minors</h2>
       <p>The service is for people aged 18 and over. We do not knowingly collect data about minors.</p>
 
-      <h3>13. Changes to this policy</h3>
+      <h2>14. Changes to this policy</h2>
       <p>We may update this policy. The current version is always at this address with its update date. When a change is material — what we collect, why, who we share it with or how long we keep it — the app shows you a summary and asks you to accept the updated policy before you continue, and we record the version you accepted and when.</p>
 
       <div class="contact">
         <strong>Contact us</strong><br>
         Email: <a href="mailto:support@vezgo.app">support@vezgo.app</a><br>
         Vezgo · Tamra, Israel<br>
-        <span style="color:#9ca3af;font-size:13px">Business No. 212345136</span>
+        <span class="quiet">Business No. 212345136</span>
       </div>
     </div>
   </section>
-  <section id="he" dir="rtl" lang="he">
+  <section lang="he" dir="rtl">
     <div class="card">
-      <h2>מדיניות פרטיות</h2>
+      <h1>מדיניות פרטיות</h1>
       <div class="updated">עודכן לאחרונה: 24 בדצמבר 2026</div>
       <p>מדיניות זו מסבירה איזה מידע אישי Vezgo אוספת, למה, עם מי הוא משותף, כמה זמן הוא נשמר ומה הזכויות שלך — בהתאם לחוק הגנת הפרטיות, התשמ"א-1981 (כולל תיקון 13) ולתקנות אבטחת המידע. המדיניות מנוסחת בלשון זכר מטעמי נוחות ומתייחסת לכל המגדרים. במקרה של סתירה, הנוסח העברי קובע.</p>
 
-      <h3>1. מי אחראי על המידע</h3>
-      <p>בעל השליטה במאגר המידע הוא Vezgo — עוסק מס׳ 212345136, טמרה, ישראל. בכל שאלה בנושא פרטיות: support@vezgo.app (בנושא: "פרטיות").</p>
+      <h2>1. מי אחראי על המידע</h2>
+      <p>בעל השליטה במאגר המידע הוא Vezgo — עוסק מס׳ 212345136, טמרה, ישראל. בכל שאלה בנושא פרטיות: <a href="mailto:support@vezgo.app">support@vezgo.app</a> (בנושא: "פרטיות").</p>
 
-      <h3>2. איזה מידע אנחנו אוספים</h3>
+      <h2>2. איזה מידע אנחנו אוספים</h2>
       <ul>
         <li>פרטי חשבון: שם מלא, אימייל, מספר טלפון, וסיסמה מוצפנת — או התחברות דרך Google או Apple. ב-Apple אפשר לבחור להסתיר את האימייל, ואז נקבל מ-Apple כתובת ממסר פרטית.</li>
         <li>פרטי רכב: יצרן, דגם, שנה, צבע, סוג מנוע ומספר רישוי. אם בוחרים "מילוי פרטים לפי מספר הרכב", האפליקציה שולחת רק את מספר הרכב למאגר הרכב הציבורי של משרד התחבורה (data.gov.il) וממלאת ממנו את הפרטים הטכניים של הרכב. כדי שמועד הטסט הבא יהיה נכון ונזכיר בזמן, גם השרת שלנו שואל את המאגר הזה: כשלרכב אין מועד, זמן קצר לפני המועד הרשום, כשהמועד עבר, ואחרי טסט שעשינו. גם כאן נשלח רק מספר הרכב. במאגר אין פרטי בעלים, ושום מידע אחר עליך לא נשלח.</li>
@@ -154,10 +164,11 @@
         <li>אם אתה עובד איתנו כנהג: העבודות שלך ומה שהרווחת, תשלומים אליך, התמונות שצילמת בעבודה, והמיקום שלך ברגע שבו אתה מתעד ביקור שלא צלח או משאיר רכב במוסך.</li>
         <li>נתונים טכניים: גרסת אפליקציה, דגם מכשיר, מזהה להתראות (Push), דוחות קריסה ודיווחי שגיאות באפליקציה (המסך והשגיאה, משויכים לחשבון כדי שנוכל לתקן).</li>
         <li>תמונת פרופיל: רק אם בחרת להעלות.</li>
+        <li>מיילים שנשלחים אלינו: בפנייה אל <a href="mailto:support@vezgo.app">support@vezgo.app</a> אנחנו שומרים את כתובת המייל, את תוכן הפנייה ואת הקבצים שצורפו, כדי שנוכל להשיב.</li>
         <li>אישור המסמכים: באיזו גרסה של התנאים ומדיניות זו אישרת, ומתי.</li>
       </ul>
 
-      <h3>3. למה אנחנו משתמשים במידע</h3>
+      <h2>3. למה אנחנו משתמשים במידע</h2>
       <ul>
         <li>לביצוע ההזמנה: איסוף, טיפול והחזרה של הרכב, ותיאום עם מכון הרישוי או המוסך.</li>
         <li>לבדיקה שהכתובת נמצאת באזור השירות, ולמניעת הזמנות עם פרטים כוזבים.</li>
@@ -168,79 +179,85 @@
         <li>לעדכונים ומבצעים — רק אם הסכמת לכך, ותמיד עם אפשרות להפסיק.</li>
       </ul>
 
-      <h3>4. האם חובה למסור את המידע</h3>
+      <h2>4. האם חובה למסור את המידע</h2>
       <p>אין חובה חוקית למסור לנו מידע. עם זאת, בלי שם, טלפון, פרטי רכב וכתובת איסוף איננו יכולים לבצע את השירות. תמונת פרופיל והסכמה לקבלת מבצעים הן רשות בלבד.</p>
 
-      <h3>5. עם מי אנחנו משתפים מידע</h3>
+      <h2>5. עם מי אנחנו משתפים מידע</h2>
       <p>איננו מוכרים מידע אישי. אנו מעבירים רק את מה שנדרש, לגורמים אלה:</p>
       <ul>
         <li>הנהגים ומוקד השירות שלנו — שם, טלפון, כתובת ופרטי רכב, לצורך ביצוע ההזמנה.</li>
         <li>מכון הרישוי או המוסך — פרטי הרכב ומה שנדרש לטיפול.</li>
-        <li>PayPlus (ישראל) — עיבוד התשלום.</li>
+        <li>PayPlus וחברת הסליקה שהיא עובדת איתה (ישראל) — עיבוד התשלום.</li>
         <li>Morning / חשבונית ירוקה (ישראל) — הפקת קבלות.</li>
         <li>Supabase — שרתים ובסיס נתונים (מאוחסן באיחוד האירופי).</li>
-        <li>Google (Firebase, Maps, התחברות Google) — התראות, דוחות קריסה, חיפוש כתובות, מפות והתחברות.</li>
+        <li>Google (Firebase, Maps, התחברות Google, Gmail) — התראות, דוחות קריסה, חיפוש כתובות, מפות, התחברות, ותיבת המייל שבה אנחנו קוראים פניות ועונים עליהן.</li>
         <li>Apple — התחברות עם Apple, רק אם בחרת בה.</li>
-        <li>Resend — שליחת מיילים תפעוליים (אישורים, איפוס סיסמה, קבלות).</li>
+        <li>Resend — שליחת מיילים תפעוליים (אישורים, איפוס סיסמה, קבלות) וקבלת המיילים שנשלחים אל <a href="mailto:support@vezgo.app">support@vezgo.app</a>.</li>
+        <li>GitHub ו-Cloudflare — אחסון האתר שלנו, הדפים האלה ומערכת הניהול של הצוות.</li>
+        <li>מאגר הרכב הציבורי של משרד התחבורה — מספר הרכב בלבד, כמפורט בסעיף 2.</li>
         <li>רשויות — רק כשהחוק מחייב, או לצורך הגנה על זכויותינו בהליך משפטי.</li>
       </ul>
 
-      <h3>6. העברת מידע אל מחוץ לישראל</h3>
+      <h2>6. העברת מידע אל מחוץ לישראל</h2>
       <p>חלק מהספקים שלנו מאחסנים מידע באיחוד האירופי ובארצות הברית. ההעברה נעשית בהתאם לתקנות הגנת הפרטיות (העברת מידע אל מאגרי מידע שמחוץ לגבולות המדינה), ולספקים שמחויבים לרמת הגנה נאותה.</p>
 
-      <h3>7. כמה זמן אנחנו שומרים מידע</h3>
+      <h2>7. כמה זמן אנחנו שומרים מידע</h2>
       <ul>
         <li>פרטי חשבון ורכב — כל עוד החשבון פעיל.</li>
         <li>הזמנות, תשלומים וקבלות — 7 שנים, כנדרש בדיני המס.</li>
         <li>הודעות צ'אט התמיכה והתמונות שבהן — 180 יום, ואז נמחקות אוטומטית. ניקוי הצ'אט באפליקציה מרוקן את המסך שלך; העותק שלנו נמחק אחרי אותם 180 יום. הודעה שדיווחת עליה נשמרת עם הדיווח עד לטיפול בתלונה.</li>
         <li>תמונות רכב והודעות עם הנהג — עד 3 שנים מההזמנה, לצורך טיפול בתביעות ומחלוקות.</li>
+        <li>מיילים אל <a href="mailto:support@vezgo.app">support@vezgo.app</a> — כל עוד הם נדרשים לטיפול בפנייה ובכל טענה שקשורה אליה.</li>
         <li>דוחות קריסה — לפי מדיניות Google, בדרך כלל עד 90 יום. דיווחי שגיאות באפליקציה — 60 יום.</li>
         <li>רישום התנאים שאישרת — כל עוד החשבון פעיל, ולאחר מכן ככל שנדרש להוכחת ההסכמה.</li>
       </ul>
       <p>לאחר מכן המידע נמחק או הופך לאנונימי.</p>
 
-      <h3>8. אבטחת מידע</h3>
-      <p>המידע מועבר בחיבור מוצפן (HTTPS/TLS) ונשמר בהרשאות גישה ברמת השורה, כך שכל משתמש ניגש רק למידע שלו, וכל עובד רק למה שנדרש לתפקידו. אישור תשלום מתבצע בצד השרת בלבד, ומתבצע גיבוי יומי. במקרה של אירוע אבטחה חמור נפעל ונדווח כנדרש בחוק.</p>
+      <h2>8. אבטחת מידע</h2>
+      <p>המידע מועבר בחיבור מוצפן (HTTPS/TLS) ונשמר בהרשאות גישה ברמת השורה, כך שכל משתמש ניגש רק למידע שלו, וכל עובד רק למה שנדרש לתפקידו. אישור תשלום מתבצע בצד השרת בלבד, ומתבצע גיבוי יומי. מנהל נכנס למערכת הניהול באימות דו־שלבי, ומה שהצוות עושה בה נרשם. במקרה של אירוע אבטחה חמור נפעל ונדווח כנדרש בחוק.</p>
 
-      <h3>9. הזכויות שלך</h3>
+      <h2>9. הזכויות שלך</h2>
       <ul>
         <li>לעיין במידע שלך (סעיף 13 לחוק).</li>
         <li>לבקש תיקון או מחיקה של מידע שאינו נכון, שלם, ברור או מעודכן (סעיף 14 לחוק).</li>
         <li>לבקש שלא נשלח לך דיוור שיווקי, בכל עת.</li>
         <li>למחוק את החשבון בכל עת.</li>
       </ul>
-      <p>לפנייה: support@vezgo.app. נענה תוך 30 יום. אם אינך מרוצה מהתשובה, ניתן לפנות לרשות להגנת הפרטיות.</p>
+      <p>לפנייה: <a href="mailto:support@vezgo.app">support@vezgo.app</a>. נענה תוך 30 יום. אם אינך מרוצה מהתשובה, ניתן לפנות לרשות להגנת הפרטיות.</p>
 
-      <h3>10. מחיקת החשבון</h3>
-      <p>ניתן למחוק את החשבון מתוך האפליקציה: פרופיל ← מחיקת חשבון. אם אינך מצליח להתחבר, שלח מייל ל-support@vezgo.app מהכתובת הרשומה בחשבון, עם הנושא "מחיקת חשבון", ונמחק אותו תוך 30 יום. רשומות שהחוק מחייב לשמור (למשל קבלות) יישמרו לתקופה הנדרשת בלבד.</p>
+      <h2>10. מחיקת החשבון</h2>
+      <p>ניתן למחוק את החשבון מתוך האפליקציה: פרופיל ← מחיקת חשבון. אם אינך מצליח להתחבר, שלח מייל ל-<a href="mailto:support@vezgo.app">support@vezgo.app</a> מהכתובת הרשומה בחשבון, עם הנושא "מחיקת חשבון", ונמחק אותו תוך 30 יום. רשומות שהחוק מחייב לשמור (למשל קבלות) יישמרו לתקופה הנדרשת בלבד.</p>
 
-      <h3>11. דיוור והתראות</h3>
+      <h2>11. דיוור והתראות</h2>
       <p>התראות שירות על ההזמנות שלך נשלחות כחלק מהשירות. הודעות שיווקיות ומבצעים יישלחו רק בהסכמתך, בהתאם לסעיף 30א לחוק התקשורת, ותמיד תוכל להפסיק אותן — בהגדרות ההתראות באפליקציה או במייל אלינו.</p>
 
-      <h3>12. קטינים</h3>
+      <h2 id="he-cookies">12. האתר שלנו ועוגיות (Cookies)</h2>
+      <p>vezgo.app והדפים האלה אינם שומרים עוגיות ואין בהם כלי מעקב לפרסום או לסטטיסטיקה. השפה שנבחרה נשמרת בדפדפן שלך בלבד. החברה שמאחסנת את הדפים רואה את הפרטים הטכניים שכל אתר רואה, כמו כתובת IP. גם באפליקציה אין כלי מעקב לפרסום.</p>
+
+      <h2>13. קטינים</h2>
       <p>השירות מיועד לבני 18 ומעלה. איננו אוספים ביודעין מידע על קטינים.</p>
 
-      <h3>13. שינויים במדיניות</h3>
+      <h2>14. שינויים במדיניות</h2>
       <p>אנו עשויים לעדכן מדיניות זו. הגרסה העדכנית מופיעה תמיד בכתובת זו עם תאריך העדכון. כשהשינוי מהותי — מה אנחנו אוספים, למה, עם מי משתפים או כמה זמן שומרים — האפליקציה תציג לך תקציר ותבקש את אישורך למדיניות המעודכנת לפני שתמשיך, ואנו נרשום באיזו גרסה אישרת ומתי.</p>
 
       <div class="contact">
         <strong>יצירת קשר</strong><br>
         אימייל: <a href="mailto:support@vezgo.app">support@vezgo.app</a><br>
         Vezgo · טמרה, ישראל<br>
-        <span style="color:#9ca3af;font-size:13px">עוסק מס׳ 212345136</span>
+        <span class="quiet">עוסק מס׳ 212345136</span>
       </div>
     </div>
   </section>
-  <section id="ar" dir="rtl" lang="ar">
+  <section lang="ar" dir="rtl">
     <div class="card">
-      <h2>سياسة الخصوصية</h2>
+      <h1>سياسة الخصوصية</h1>
       <div class="updated">آخر تحديث: 24 كانون الأول/ديسمبر 2026</div>
       <p>توضح هذه السياسة ما هي المعلومات الشخصية التي يجمعها Vezgo، ولماذا، ومع من تُشارك، وكم تُحفظ، وما هي حقوقك — وفق قانون حماية الخصوصية الإسرائيلي لسنة 1981 (بما في ذلك التعديل 13) وأنظمة أمن المعلومات. في حال وجود اختلاف بين النص العبري والترجمة، يسري النص العبري.</p>
 
-      <h3>1. من المسؤول عن معلوماتك</h3>
-      <p>صاحب السيطرة على قاعدة البيانات هو Vezgo — مصلحة رقم 212345136، طمرة، إسرائيل. لأي سؤال حول الخصوصية: support@vezgo.app (الموضوع: "خصوصية").</p>
+      <h2>1. من المسؤول عن معلوماتك</h2>
+      <p>صاحب السيطرة على قاعدة البيانات هو Vezgo — مصلحة رقم 212345136، طمرة، إسرائيل. لأي سؤال حول الخصوصية: <a href="mailto:support@vezgo.app">support@vezgo.app</a> (الموضوع: "خصوصية").</p>
 
-      <h3>2. ما المعلومات التي نجمعها</h3>
+      <h2>2. ما المعلومات التي نجمعها</h2>
       <ul>
         <li>بيانات الحساب: الاسم الكامل، البريد الإلكتروني، رقم الهاتف، وكلمة مرور مشفّرة — أو الدخول عبر Google أو Apple. مع Apple يمكنك اختيار إخفاء بريدك، فنتلقى من Apple عنوان ترحيل خاصًا.</li>
         <li>بيانات المركبة: الشركة المصنّعة، الطراز، السنة، اللون، نوع المحرّك ورقم اللوحة. إذا اخترت "تعبئة التفاصيل حسب رقم السيارة"، يرسل التطبيق رقم السيارة فقط إلى سجل المركبات العام لوزارة المواصلات (data.gov.il) ويملأ منه التفاصيل التقنية للسيارة. ولكي يبقى موعد الفحص القادم صحيحًا ونذكّرك في الوقت المناسب، يسأل خادمنا هذا السجل أيضًا: عندما لا يكون للسيارة موعد، وقبل الموعد المسجّل بوقت قصير، وعندما يمرّ الموعد، وبعد فحص أجريناه. وهنا أيضًا يُرسل رقم السيارة فقط. لا يحتوي السجل على تفاصيل المالك، ولا تُرسل أي معلومات أخرى عنك.</li>
@@ -255,10 +272,11 @@
         <li>إذا كنت تعمل معنا سائقًا: أعمالك وما ربحته، والدفعات لك، والصور التي تلتقطها أثناء العمل، وموقعك لحظة توثيق زيارة لم تنجح أو ترك مركبة في الكراج.</li>
         <li>بيانات تقنية: إصدار التطبيق، طراز الجهاز، معرّف الإشعارات، تقارير الأعطال، وتقارير أخطاء التطبيق (الشاشة والخطأ، مرتبطة بحسابك لنتمكن من الإصلاح).</li>
         <li>صورة الملف الشخصي: فقط إذا اخترت رفعها.</li>
+        <li>الرسائل البريدية التي تصلنا: عند الكتابة إلى <a href="mailto:support@vezgo.app">support@vezgo.app</a> نحفظ عنوان البريد ومحتوى الرسالة والملفات المرفقة، لنتمكن من الرد.</li>
         <li>الموافقة على هذه الوثائق: أي إصدار من الشروط وهذه السياسة وافقت عليه، ومتى.</li>
       </ul>
 
-      <h3>3. لماذا نستخدم المعلومات</h3>
+      <h2>3. لماذا نستخدم المعلومات</h2>
       <ul>
         <li>لتنفيذ طلبك: استلام المركبة وخدمتها وإعادتها، والتنسيق مع مركز الفحص أو الكراج.</li>
         <li>للتحقّق من أن العنوان داخل منطقة الخدمة، ولمنع الطلبات ببيانات كاذبة.</li>
@@ -269,86 +287,84 @@
         <li>للأخبار والعروض — فقط إذا وافقت، ومع إمكانية الإيقاف دائماً.</li>
       </ul>
 
-      <h3>4. هل يجب عليك تقديم المعلومات</h3>
+      <h2>4. هل يجب عليك تقديم المعلومات</h2>
       <p>لا يوجد التزام قانوني بتقديم أي معلومات. لكن بدون الاسم والهاتف وبيانات المركبة وعنوان الاستلام لا يمكننا تقديم الخدمة. صورة الملف الشخصي والموافقة على العروض اختيارية.</p>
 
-      <h3>5. مع من نشارك المعلومات</h3>
+      <h2>5. مع من نشارك المعلومات</h2>
       <p>لا نبيع المعلومات الشخصية. ننقل فقط ما يلزم إلى:</p>
       <ul>
         <li>سائقينا وفريق الدعم — الاسم والهاتف والعنوان وبيانات المركبة، لتنفيذ الطلب.</li>
         <li>مركز الفحص أو الكراج — بيانات المركبة وما تحتاجه الخدمة.</li>
-        <li>PayPlus (إسرائيل) — معالجة الدفع.</li>
+        <li>PayPlus وشركة المقاصة التي تعمل معها (إسرائيل) — معالجة الدفع.</li>
         <li>Morning / الفاتورة الخضراء (إسرائيل) — إصدار الإيصالات.</li>
         <li>Supabase — الخوادم وقاعدة البيانات (مستضافة في الاتحاد الأوروبي).</li>
-        <li>Google (Firebase وMaps وتسجيل الدخول عبر Google) — الإشعارات وتقارير الأعطال والبحث عن العناوين والخرائط وتسجيل الدخول.</li>
+        <li>Google (Firebase وMaps وتسجيل الدخول عبر Google وGmail) — الإشعارات وتقارير الأعطال والبحث عن العناوين والخرائط وتسجيل الدخول، وصندوق البريد الذي نقرأ فيه الرسائل ونردّ عليها.</li>
         <li>Apple — تسجيل الدخول عبر Apple، فقط إذا اخترته.</li>
-        <li>Resend — إرسال الرسائل التشغيلية (التأكيدات، إعادة تعيين كلمة المرور، الإيصالات).</li>
+        <li>Resend — إرسال الرسائل التشغيلية (التأكيدات، إعادة تعيين كلمة المرور، الإيصالات) واستقبال البريد المرسل إلى <a href="mailto:support@vezgo.app">support@vezgo.app</a>.</li>
+        <li>GitHub وCloudflare — استضافة موقعنا وهذه الصفحات ونظام إدارة الفريق.</li>
+        <li>سجل المركبات العام لوزارة المواصلات — رقم السيارة فقط، كما هو موضح في البند 2.</li>
         <li>السلطات — فقط عندما يفرض القانون ذلك، أو لحماية حقوقنا في إجراء قانوني.</li>
       </ul>
 
-      <h3>6. نقل المعلومات إلى خارج إسرائيل</h3>
+      <h2>6. نقل المعلومات إلى خارج إسرائيل</h2>
       <p>يخزّن بعض مزوّدينا المعلومات في الاتحاد الأوروبي والولايات المتحدة. يتم النقل وفق أنظمة حماية الخصوصية (نقل معلومات إلى قواعد بيانات خارج حدود الدولة)، وإلى مزوّدين ملتزمين بمستوى حماية مناسب.</p>
 
-      <h3>7. مدة حفظ المعلومات</h3>
+      <h2>7. مدة حفظ المعلومات</h2>
       <ul>
         <li>بيانات الحساب والمركبة — طالما الحساب فعّال.</li>
         <li>الطلبات والمدفوعات والإيصالات — 7 سنوات، كما تفرض قوانين الضرائب.</li>
         <li>رسائل دردشة الدعم والصور التي فيها — 180 يومًا، ثم تُحذف تلقائيًا. مسح الدردشة في التطبيق يُفرغ شاشتك؛ أما نسختنا فتُحذف بعد 180 يومًا نفسها. الرسالة التي أبلغت عنها تُحفظ مع البلاغ حتى معالجة الشكوى.</li>
         <li>صور المركبة والرسائل مع السائق — حتى 3 سنوات من الطلب، لمعالجة المطالبات والخلافات.</li>
+        <li>البريد المرسل إلى <a href="mailto:support@vezgo.app">support@vezgo.app</a> — طالما كان لازمًا لمعالجة الموضوع وأي مطالبة تخصه.</li>
         <li>تقارير الأعطال — وفق سياسة Google، عادةً حتى 90 يوماً. تقارير أخطاء التطبيق — 60 يومًا.</li>
         <li>سجل الشروط التي وافقت عليها — طالما الحساب فعّال، وبعد ذلك بالقدر اللازم لإثبات الموافقة.</li>
       </ul>
       <p>بعد ذلك تُحذف المعلومات أو تصبح مجهولة الهوية.</p>
 
-      <h3>8. أمن المعلومات</h3>
-      <p>تنتقل المعلومات عبر اتصالات مشفّرة (HTTPS/TLS) وتُحفظ بصلاحيات وصول على مستوى السجلّ، بحيث يصل كل مستخدم إلى معلوماته فقط، وكل موظف إلى ما يحتاجه لعمله فقط. يتم تأكيد الدفع على الخادم فقط، ويُنسخ احتياطياً يومياً. في حال وقوع حادث أمني خطير، سنتصرّف ونبلّغ كما يفرض القانون.</p>
+      <h2>8. أمن المعلومات</h2>
+      <p>تنتقل المعلومات عبر اتصالات مشفّرة (HTTPS/TLS) وتُحفظ بصلاحيات وصول على مستوى السجلّ، بحيث يصل كل مستخدم إلى معلوماته فقط، وكل موظف إلى ما يحتاجه لعمله فقط. يتم تأكيد الدفع على الخادم فقط، ويُنسخ احتياطياً يومياً. يدخل المدير إلى نظام الإدارة بخطوتين للتحقق، ويُسجَّل ما يفعله الفريق فيه. في حال وقوع حادث أمني خطير، سنتصرّف ونبلّغ كما يفرض القانون.</p>
 
-      <h3>9. حقوقك</h3>
+      <h2>9. حقوقك</h2>
       <ul>
         <li>الاطلاع على المعلومات التي نحتفظ بها عنك (البند 13 من القانون).</li>
         <li>طلب تصحيح أو حذف معلومات غير صحيحة أو غير كاملة أو غير واضحة أو غير محدّثة (البند 14).</li>
         <li>إيقاف الرسائل التسويقية في أي وقت.</li>
         <li>حذف حسابك في أي وقت.</li>
       </ul>
-      <p>راسلنا على support@vezgo.app. نردّ خلال 30 يوماً. وإذا لم تكن راضياً، يمكنك التوجّه إلى سلطة حماية الخصوصية.</p>
+      <p>راسلنا على <a href="mailto:support@vezgo.app">support@vezgo.app</a>. نردّ خلال 30 يوماً. وإذا لم تكن راضياً، يمكنك التوجّه إلى سلطة حماية الخصوصية.</p>
 
-      <h3>10. حذف الحساب</h3>
-      <p>احذف حسابك من التطبيق: الملف الشخصي ← حذف الحساب. إذا لم تتمكّن من الدخول، أرسل بريداً إلى support@vezgo.app من العنوان المسجّل في الحساب بعنوان "حذف الحساب"، وسنحذفه خلال 30 يوماً. السجلات التي يفرض القانون حفظها (مثل الإيصالات) تُحفظ للمدة المطلوبة فقط.</p>
+      <h2>10. حذف الحساب</h2>
+      <p>احذف حسابك من التطبيق: الملف الشخصي ← حذف الحساب. إذا لم تتمكّن من الدخول، أرسل بريداً إلى <a href="mailto:support@vezgo.app">support@vezgo.app</a> من العنوان المسجّل في الحساب بعنوان "حذف الحساب"، وسنحذفه خلال 30 يوماً. السجلات التي يفرض القانون حفظها (مثل الإيصالات) تُحفظ للمدة المطلوبة فقط.</p>
 
-      <h3>11. الرسائل والإشعارات</h3>
+      <h2>11. الرسائل والإشعارات</h2>
       <p>إشعارات الخدمة الخاصة بطلباتك جزء من الخدمة. الرسائل التسويقية والعروض تُرسل فقط بموافقتك، وفق البند 30أ من قانون الاتصالات، ويمكنك إيقافها دائماً — من إعدادات الإشعارات في التطبيق أو بمراسلتنا.</p>
 
-      <h3>12. القاصرون</h3>
+      <h2 id="ar-cookies">12. موقعنا وملفات تعريف الارتباط (Cookies)</h2>
+      <p>لا يحفظ vezgo.app ولا هذه الصفحات أي ملفات تعريف ارتباط، ولا تحتوي على أدوات تتبع للإعلانات أو الإحصاءات. تُحفظ اللغة التي تختارها في متصفحك فقط. ترى الشركة المستضيفة للصفحات التفاصيل التقنية التي يراها أي موقع، مثل عنوان IP. والتطبيق أيضًا لا يحتوي على أدوات تتبع إعلانية.</p>
+
+      <h2>13. القاصرون</h2>
       <p>الخدمة مخصّصة لمن هم في سن 18 فما فوق. لا نجمع عن علم معلومات عن القاصرين.</p>
 
-      <h3>13. التغييرات على السياسة</h3>
+      <h2>14. التغييرات على السياسة</h2>
       <p>قد نحدّث هذه السياسة. النسخة الحالية موجودة دائماً على هذا العنوان مع تاريخ التحديث. عندما يكون التغيير جوهريًا — ما نجمعه، أو لماذا، أو مع من نشاركه، أو مدة حفظه — يعرض التطبيق ملخصًا ويطلب موافقتك على السياسة المحدّثة قبل المتابعة، ونسجّل الإصدار الذي وافقت عليه ومتى.</p>
 
       <div class="contact">
         <strong>تواصل معنا</strong><br>
         البريد الإلكتروني: <a href="mailto:support@vezgo.app">support@vezgo.app</a><br>
         Vezgo · طمرة، إسرائيل<br>
-        <span style="color:#9ca3af;font-size:13px">رقم المصلحة 212345136</span>
+        <span class="quiet">رقم المصلحة 212345136</span>
       </div>
     </div>
   </section>
-</div>
+</main>
 
-<footer>© 2026 Vezgo</footer>
-
-<script>
-function show(id, btn){
-  document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-}
-// Open the tab named in the address (#he / #ar), e.g. from the app.
-(function(){
-  var id=(location.hash||'').slice(1);
-  var i={en:0,he:1,ar:2}[id];
-  if(i!==undefined){ show(id, document.querySelectorAll('.tabs button')[i]); setTimeout(function(){window.scrollTo(0,0);},0); }
-})();
-</script>
+<footer>
+  <div class="foot">
+    <p><span dir="ltr">© 2026 Vezgo</span>. <span data-t="rights">All rights reserved.</span></p>
+    <a href="https://vezgo.app/cancel/" data-site="https://vezgo.app/cancel/?l=" data-t="cancel">Cancel an order</a>
+    <a href="https://vezgo.app/" data-site="https://vezgo.app/?lang=" data-t="site">Vezgo website</a>
+  </div>
+</footer>
+<script src="legal.js"></script>
 </body>
 </html>
